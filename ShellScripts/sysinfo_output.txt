@@ -1,0 +1,24 @@
+================================
+System Information Report
+Name: Garima
+Roll Number: 2601010311
+Date: Thu Dec  3 18:22:29 UTC 2026
+================================
+
+CPU Model:
+Model name:                              Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+
+Number of CPU Cores:
+8
+
+Memory Information:
+Total Memory: 3.7Gi
+Used Memory: 492Mi
+
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+polkitd     1908  0.0  0.2 306444  8548 ?        Ssl  18:15   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+garima-+    1303  0.0  0.1   6400  5600 pts/0    Ss   17:49   0:00 -bash
+root           1  0.0  0.4  24496 15728 ?        Ss   14:30   0:02 /sbin/init
+
+Report generated successfully.

@@ -1,0 +1,59 @@
+total 152
+drwxr-x--- 12 garima-cyber garima-cyber  4096 Dec  3 17:49 .
+drwxr-xr-x  3 root         root          4096 Oct  7 08:35 ..
+-rw-------  1 garima-cyber garima-cyber 57599 Dec  3 17:49 .bash_history
+-rw-r--r--  1 garima-cyber garima-cyber   220 Oct  7 08:35 .bash_logout
+-rw-r--r--  1 garima-cyber garima-cyber  3771 Oct  7 08:35 .bashrc
+drwxr-x---  4 garima-cyber garima-cyber  4096 Oct  7 08:48 .cache
+drwxr-x---  4 garima-cyber garima-cyber  4096 Dec  2 14:07 .config
+-rw-r--r--  1 garima-cyber garima-cyber    98 Nov 20 17:49 .gitconfig
+drwxr-xr-x  2 garima-cyber garima-cyber  4096 Oct  7 08:48 .landscape
+-rw-------  1 garima-cyber garima-cyber    20 Dec  3 16:54 .lesshst
+drwx------  3 garima-cyber garima-cyber  4096 Nov 17 06:56 .local
+-rw-r--r--  1 garima-cyber garima-cyber     0 Dec  3 14:06 .motd_shown
+-rw-r--r--  1 garima-cyber garima-cyber   807 Oct  7 08:35 .profile
+drwxr-xr-x  8 garima-cyber garima-cyber  4096 Dec  3 18:06 DeveloperPortfolio
+drwxr-xr-x  7 garima-cyber garima-cyber  4096 Dec  2 14:25 Downloads
+drwxr-xr-x  5 garima-cyber garima-cyber  4096 Nov 17 06:34 Storage_Analysis
+drwxr-xr-x  2 garima-cyber garima-cyber  4096 Dec  2 14:24 cse103_backups
+drwxr-xr-x  4 garima-cyber garima-cyber  4096 Dec  2 13:39 cse103_lab
+drwxr-xr-x  3 garima-cyber garima-cyber  4096 Dec  3 16:52 developer-portfolio
+-rwxr-xr-x  1 garima-cyber garima-cyber   401 Dec  2 08:07 script1_hello.sh
+-rwxr-xr-x  1 garima-cyber garima-cyber   506 Dec  2 08:09 script2_loops.sh
+-rwxr-xr-x  1 garima-cyber garima-cyber   574 Dec  2 08:10 script3_functions.sh
+-rwxr-xr-x  1 garima-cyber garima-cyber  1600 Dec  2 08:35 script4_backup.sh
+-rw-r--r--  1 garima-cyber garima-cyber     0 Nov 17 06:20 storage_analysis.sh
+-rw-r--r--  1 garima-cyber garima-cyber  5645 Nov 21 12:08 users.json
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24496 15728 ?        Ss   14:30   0:02 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  14:30   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   14:30   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  14:30   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.7  67028 30932 ?        S<s  14:30   0:01 /usr/lib/systemd/systemd-journald
+systemd+      67  0.0  0.3  22416 14456 ?        Ss   14:30   0:00 /usr/lib/systemd/systemd-resolved
+root          92  0.0  0.3  34720 12036 ?        Ss   14:30   0:02 /usr/lib/systemd/systemd-udevd
+root         115  0.0  0.0   2888  1952 ?        Ss   14:30   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         119  0.0  0.0   4472  3084 ?        Ss   14:30   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   74G  165G  31% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.9G   52K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  516K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             238G   74G  165G  31% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           384M   12K  384M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       492Mi       3.3Gi       4.1Mi       148Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
